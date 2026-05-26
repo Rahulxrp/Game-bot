@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Golden medallion main disc -->
+    <path
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"
+        android:fillColor="#B8860B" />
+    <path
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"
+        android:fillColor="#DAA520" />
+    <path
+        android:pathData="M54,54m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"
+        android:fillColor="#FFD700" />
+    <!-- Etched ancient geometric patterns -->
+    <path
+        android:pathData="M44,44 L64,44 L64,64 L44,64 Z"
+        android:strokeColor="#B8860B"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M54,39 L54,69 M39,54 L69,54"
+        android:strokeColor="#B8860B"
+        android:strokeWidth="2.5" />
+    <!-- Inner sacred core -->
+    <path
+        android:pathData="M 54, 54 m -8, 0 a 8,8 0 1,1 16,0 a 8,8 0 1,1 -16,0"
+        android:fillColor="#12241C" />
+    <path
+        android:pathData="M54,50 L57,53 L54,56 L51,53 Z"
+        android:fillColor="#FFD700" />
+</vector>

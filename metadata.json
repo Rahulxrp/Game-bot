@@ -1,0 +1,6 @@
+{
+  "name": "Temple Runner",
+  "description": "An action-packed 2D endless running temple runner game with swiping, powerups, shop, and local high scores database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
